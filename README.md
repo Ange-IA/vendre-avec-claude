@@ -36,6 +36,6 @@ Copie le contenu de [`vendre/SKILL.md`](vendre/SKILL.md) au début d'une discuss
 
 ## Qui fait ça ?
 
-Ange, une astuce IA par jour en français : **@ange_ia_fr** sur TikTok.
+Ange, une astuce IA par jour en français : [@alexangeia sur TikTok](https://www.tiktok.com/@alexangeia).
 
 Licence MIT.
